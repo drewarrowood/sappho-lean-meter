@@ -1,0 +1,6 @@
+The Greek text in texts/fr_1.txt is Sappho fragment 1 as given by Dickinson
+College Commentaries (https://dcc.dickinson.edu/sappho/frag-1), used under
+CC BY-SA. The file keeps the header from the fetch of 2026-12-03. DCC names
+Campbell 1982 and Voigt 1971 as the main sources of this text.
+
+That header's licence note points at this file.
